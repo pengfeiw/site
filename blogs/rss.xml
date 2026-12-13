@@ -9,13 +9,13 @@
             <link>https://pengfeixc.com</link>
         </image>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Fri, 11 Dec 2026 09:02:10 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 13 Dec 2026 12:43:35 GMT</lastBuildDate>
         <atom:link href="https://pengfeixc.com/rss.xml" rel="self" type="application/rss+xml"/>
-        <pubDate>Fri, 11 Dec 2026 09:01:50 GMT</pubDate>
+        <pubDate>Sun, 13 Dec 2026 12:43:16 GMT</pubDate>
         <copyright><![CDATA[All rights reserved 2026, Ibas]]></copyright>
         <item>
             <title><![CDATA[如何理解 Harness？]]></title>
-            <description><![CDATA[harness-engineering]]></description>
+            <description><![CDATA[Harness 是围绕语言模型构建的软件系统，包含工具、记忆、状态、执行环境、安全规则和可观测性。]]></description>
             <link>https://pengfeixc.com/blogs/ai/how-to-understand-harness.html</link>
             <guid isPermaLink="false">https://pengfeixc.com/blogs/ai/how-to-understand-harness.html</guid>
             <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
@@ -1042,13 +1042,6 @@
             <pubDate>Mon, 21 Jun 2021 00:00:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[高效率种子填充算法]]></title>
-            <description><![CDATA[高效率种子填充算法的实现]]></description>
-            <link>https://pengfeixc.com/blogs/computer-graphics/efficent-SeedFilling-algorithm.html</link>
-            <guid isPermaLink="false">https://pengfeixc.com/blogs/computer-graphics/efficent-SeedFilling-algorithm.html</guid>
-            <pubDate>Mon, 21 Jun 2021 00:00:00 GMT</pubDate>
-        </item>
-        <item>
             <title><![CDATA[MINICODE]]></title>
             <description><![CDATA[minicode平台介绍]]></description>
             <link>https://pengfeixc.com/blogs/minicode/minicode-introduction.html</link>
@@ -1154,18 +1147,37 @@
             <pubDate>Fri, 02 Apr 2021 00:00:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[单链表—找到链表中倒数第k个结点]]></title>
-            <description><![CDATA[利用双指针的思想，求单链表中倒数第k个结点。]]></description>
-            <link>https://pengfeixc.com/blogs/algorithm-math/singleLinkedList.html</link>
-            <guid isPermaLink="false">https://pengfeixc.com/blogs/algorithm-math/singleLinkedList.html</guid>
-            <pubDate>Thu, 01 Apr 2021 00:00:00 GMT</pubDate>
-        </item>
-        <item>
             <title><![CDATA[useEffect和useLayoutEffect的区别]]></title>
             <description><![CDATA[了解useEffect和useLayoutEffect的执行过程，知道什么时候该用useEffect，什么时候应该用useLayoutEffect。]]></description>
             <link>https://pengfeixc.com/blogs/react/useEffect-and-useLayoutEffect.html</link>
             <guid isPermaLink="false">https://pengfeixc.com/blogs/react/useEffect-and-useLayoutEffect.html</guid>
             <pubDate>Wed, 24 Mar 2021 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[几何约束求解基础知识]]></title>
+            <link>https://pengfeixc.com/blogs/computer-graphics/undefined.html</link>
+            <guid isPermaLink="false">https://pengfeixc.com/blogs/computer-graphics/undefined.html</guid>
+            <pubDate>Invalid Date</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[几何约束自由度计算与Jacobian]]></title>
+            <link>https://pengfeixc.com/blogs/computer-graphics/undefined.html</link>
+            <guid isPermaLink="false">https://pengfeixc.com/blogs/computer-graphics/undefined.html</guid>
+            <pubDate>Invalid Date</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[高效率种子填充算法]]></title>
+            <description><![CDATA[高效率种子填充算法的实现]]></description>
+            <link>https://pengfeixc.com/blogs/computer-graphics/efficent-SeedFilling-algorithm.html</link>
+            <guid isPermaLink="false">https://pengfeixc.com/blogs/computer-graphics/efficent-SeedFilling-algorithm.html</guid>
+            <pubDate>Mon, 21 Jun 2021 00:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[单链表—找到链表中倒数第k个结点]]></title>
+            <description><![CDATA[利用双指针的思想，求单链表中倒数第k个结点。]]></description>
+            <link>https://pengfeixc.com/blogs/algorithm-math/singleLinkedList.html</link>
+            <guid isPermaLink="false">https://pengfeixc.com/blogs/algorithm-math/singleLinkedList.html</guid>
+            <pubDate>Thu, 01 Apr 2021 00:00:00 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[组件通信之ref]]></title>
