@@ -9,10 +9,17 @@
             <link>https://pengfeixc.com</link>
         </image>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sun, 13 Dec 2026 12:44:22 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 14 Dec 2026 01:42:28 GMT</lastBuildDate>
         <atom:link href="https://pengfeixc.com/rss.xml" rel="self" type="application/rss+xml"/>
-        <pubDate>Sun, 13 Dec 2026 12:44:01 GMT</pubDate>
+        <pubDate>Mon, 14 Dec 2026 01:42:06 GMT</pubDate>
         <copyright><![CDATA[All rights reserved 2026, Ibas]]></copyright>
+        <item>
+            <title><![CDATA[几何约束求解基础知识]]></title>
+            <description><![CDATA[几何约束的一些基本知识。]]></description>
+            <link>https://pengfeixc.com/blogs/computer-graphics/geom-constraints-1.html</link>
+            <guid isPermaLink="false">https://pengfeixc.com/blogs/computer-graphics/geom-constraints-1.html</guid>
+            <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
         <item>
             <title><![CDATA[如何理解 Harness？]]></title>
             <description><![CDATA[Harness 是围绕语言模型构建的软件系统，包含工具、记忆、状态、执行环境、安全规则和可观测性。]]></description>
@@ -1021,13 +1028,6 @@
             <pubDate>Fri, 02 Jul 2021 00:00:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[坐标系统和glMatrix(GLM)]]></title>
-            <description><![CDATA[使用webgl/opengl如何去构建一个三维场景，使用了哪些坐标系统，坐标系之间是如何转换的。]]></description>
-            <link>https://pengfeixc.com/blogs/computer-graphics/coordinate-system-and-glm.html</link>
-            <guid isPermaLink="false">https://pengfeixc.com/blogs/computer-graphics/coordinate-system-and-glm.html</guid>
-            <pubDate>Sun, 27 Jun 2021 00:00:00 GMT</pubDate>
-        </item>
-        <item>
             <title><![CDATA[webgl实现3D俄罗斯方块]]></title>
             <description><![CDATA[webgl实现一个3d版的俄罗斯方块，讲述如何去实现一个俄罗斯方块游戏的算法思路。]]></description>
             <link>https://pengfeixc.com/blogs/minicode/3d-tetris.html</link>
@@ -1154,16 +1154,17 @@
             <pubDate>Wed, 24 Mar 2021 00:00:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[几何约束求解基础知识]]></title>
+            <title><![CDATA[几何约束自由度计算与Jacobian]]></title>
             <link>https://pengfeixc.com/blogs/computer-graphics/undefined.html</link>
             <guid isPermaLink="false">https://pengfeixc.com/blogs/computer-graphics/undefined.html</guid>
             <pubDate>Invalid Date</pubDate>
         </item>
         <item>
-            <title><![CDATA[几何约束自由度计算与Jacobian]]></title>
-            <link>https://pengfeixc.com/blogs/computer-graphics/undefined.html</link>
-            <guid isPermaLink="false">https://pengfeixc.com/blogs/computer-graphics/undefined.html</guid>
-            <pubDate>Invalid Date</pubDate>
+            <title><![CDATA[坐标系统和glMatrix(GLM)]]></title>
+            <description><![CDATA[使用webgl/opengl如何去构建一个三维场景，使用了哪些坐标系统，坐标系之间是如何转换的。]]></description>
+            <link>https://pengfeixc.com/blogs/computer-graphics/coordinate-system-and-glm.html</link>
+            <guid isPermaLink="false">https://pengfeixc.com/blogs/computer-graphics/coordinate-system-and-glm.html</guid>
+            <pubDate>Sun, 27 Jun 2021 00:00:00 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[高效率种子填充算法]]></title>
